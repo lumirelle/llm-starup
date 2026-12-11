@@ -1,5 +1,8 @@
 # LLM
 
+> [!Note]
+> Try [Llama.app](https://llama.app/)!
+
 Local LLM setup scripts (with params), for personal usage.
 
 Powered by llama.cpp.
